@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+tests/
+**/.vs/
+**/bin/
+**/obj/
+**/node_modules/
+**/.env
+*.md
